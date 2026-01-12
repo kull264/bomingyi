@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 博明一眼镜 (Bomingyi Optical)",
+  "description": "面向中小型眼镜店及独立验光师的极简、高效会员管理与数据分析一站式平台，支持处方录入、订单打印及多维数据分析。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
